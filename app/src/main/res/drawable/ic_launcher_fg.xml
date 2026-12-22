@@ -1,0 +1,53 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer frosted glass squircle -->
+    <path
+        android:pathData="M34,24 L74,24 Q84,24 84,34 L84,74 Q84,84 74,84 L34,84 Q24,84 24,74 L24,34 Q24,24 34,24 Z"
+        android:strokeWidth="2.2">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="84"
+                android:endY="84"
+                android:startX="24"
+                android:startY="24"
+                android:type="linear">
+                <item android:color="#88FFFFFF" android:offset="0.0" />
+                <item android:color="#337DD3FC" android:offset="0.5" />
+                <item android:color="#22C084FC" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="84"
+                android:endY="84"
+                android:startX="24"
+                android:startY="24"
+                android:type="linear">
+                <item android:color="#EEFFFFFF" android:offset="0.0" />
+                <item android:color="#55FFFFFF" android:offset="0.5" />
+                <item android:color="#AA5EEAD4" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- 4 liquid glass app orbs inside -->
+    <path
+        android:fillColor="#D9FFFFFF"
+        android:pathData="M43,43m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <path
+        android:fillColor="#CC5EEAD4"
+        android:pathData="M65,43m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <path
+        android:fillColor="#CC93C5FD"
+        android:pathData="M43,65m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <path
+        android:fillColor="#CCC4B5FD"
+        android:pathData="M65,65m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <!-- Specular glint -->
+    <path
+        android:fillColor="#55FFFFFF"
+        android:pathData="M34,27 L64,27 Q52,35 30,45 L30,34 Q30,27 34,27 Z" />
+</vector>

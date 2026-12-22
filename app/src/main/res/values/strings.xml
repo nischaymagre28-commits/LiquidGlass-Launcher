@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LiquidGlass</string>
+    <string name="settings_title">LiquidGlass Settings</string>
+    <string name="hidden_apps_title">Hidden Apps</string>
+    <string name="search_hint">Search apps or web…</string>
+    <string name="drawer_search_hint">Search installed apps…</string>
+    <string name="default_launcher_title">Set as Default Launcher</string>
+    <string name="default_launcher_sub">Use LiquidGlass every time you press Home</string>
+</resources>

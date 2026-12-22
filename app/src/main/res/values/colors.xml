@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="glass_white_high">#F2FFFFFF</color>
+    <color name="glass_white_mid">#CCFFFFFF</color>
+    <color name="glass_white_low">#88FFFFFF</color>
+    <color name="glass_white_hairline">#55FFFFFF</color>
+    <color name="glass_accent_cyan">#FF5EEAD4</color>
+    <color name="glass_accent_blue">#FF60A5FA</color>
+    <color name="glass_accent_violet">#FFA78BFA</color>
+    <color name="glass_accent_rose">#FFFB7185</color>
+    <color name="glass_bg_dark">#FF060B18</color>
+    <color name="glass_bg_surface">#FF0E1729</color>
+    <color name="glass_danger">#FFF87171</color>
+</resources>
