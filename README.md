@@ -3,7 +3,9 @@
 An ultra-lightweight (~2.7 MB), hardware-accelerated **Liquid Glass Transparent UI Android Launcher** built natively in Kotlin for **all Android 8.0+ devices** — specially tuned for both **Google Pixel 10a (120Hz OLED)** and **Realme C83 5G (144Hz LCD / 4–6GB RAM)**.
 
 ## Download APK
-Go to **[Releases](../../releases/latest)** and download **`LiquidGlass-Launcher-v1.0.0.apk`**.
+**[Download LiquidGlass-Launcher-v1.0.0.apk (2.7 MB)](https://github.com/nischaymagre28-commits/LiquidGlass-Launcher/raw/main/LiquidGlass-Launcher-v1.0.0.apk)**
+
+(Direct installable APK signed with APK Signature Scheme v2 — works on Google Pixel 10a, Realme C83, and all Android 8.0+ phones.)
 
 ## Key Features
 - **True Transparent Liquid Glass UI** — Your real static or live wallpaper shines through frosted glass cards with specular highlights and tilt-reactive prismatic rim glint.
